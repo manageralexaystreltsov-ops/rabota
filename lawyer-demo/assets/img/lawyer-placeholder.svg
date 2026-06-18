@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="20= 20=>2">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#123a5c"/>
+      <stop offset="100%" style="stop-color:#0a2540"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <circle cx="200" cy="180" r="72" fill="rgba(255,215,0,0.15)" stroke="rgba(255,215,0,0.5)" stroke-width="3"/>
+  <text x="200" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="72" font-weight="800" fill="#ffd700"></text>
+  <text x="200" y="420" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#ffffff">20= 20=>2</text>
+  <text x="200" y="452" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#9ca3af">.@8AB � 070EAB0=</text>
+</svg>
